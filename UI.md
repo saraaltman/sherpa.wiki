@@ -1,0 +1,1 @@
+The UI is designed in Figma: https://www.figma.com/file/7Lq1bo3pXeWH3w6rfNobpv/Sherpa?node-id=1%3A4&t=7U1lgNwkAb9SvIfH-1
