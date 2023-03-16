@@ -27,6 +27,7 @@ The database is MongoDB
     name: String
     mountain: String (mountain id)
     trailLevel: TrailLevel
+    difficulty: TrailDifficulty
     rating: Number
     mountainMapURL: String
 
@@ -35,6 +36,7 @@ The database is MongoDB
     user: String (user id)
     entity: String (mountain or trail id)
     rating: Number
+    trailDifficulty: Number
     note: String
     reviewType: ReviewType
 
@@ -44,3 +46,4 @@ The database is MongoDB
     ReviewType - Mountain, Trail
     State - All US States
     TrailLevel - Green, Blue, Black, Double Black
+    TrailDifficulty - Easy, Medium, Hard
